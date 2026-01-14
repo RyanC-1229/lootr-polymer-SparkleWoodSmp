@@ -15,7 +15,7 @@ import org.joml.Vector3f;
 public class LootrInventoryRenderer implements BlockWithElementHolder {
     @Override
     public @Nullable ElementHolder createElementHolder(ServerWorld world, BlockPos pos, BlockState initialBlockState) {
-        var state = Blocks.LODESTONE.getDefaultState();
+        var state = Blocks.GOLD_BLOCK.getDefaultState();
         float depth = (initialBlockState.isIn(ConventionalBlockTags.CHESTS) ? 14/16f : 1f) + 1/24f;
 
         float scale = 0.2f;
